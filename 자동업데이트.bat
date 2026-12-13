@@ -14,4 +14,4 @@ git commit -m "매주 주보 자동 업데이트"
 git push origin main
 
 echo === 업데이트가 완료되었습니다! 5초 뒤 창이 닫힙니다. ===
-timeout /t 5
+pause
